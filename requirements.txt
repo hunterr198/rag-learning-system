@@ -1,0 +1,29 @@
+# 核心
+faiss-cpu>=1.7.4
+openai>=1.0.0
+dashscope>=1.14.0          # 千问 API
+
+# 文档解析
+pdfplumber>=0.9.0
+pymupdf>=1.23.0
+python-docx>=0.8.11
+markdown-it-py>=3.0.0
+
+# 检索增强
+rank-bm25>=0.2.2           # BM25 关键词检索
+sentence-transformers>=2.2.0  # BGE-Reranker
+
+# 数据处理
+numpy>=1.24.0
+tiktoken>=0.5.0
+
+# 工具
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+rich>=13.0.0               # 美化输出
+
+# 学习
+jupyter>=1.0.0
+
+# Web UI
+streamlit>=1.28.0
